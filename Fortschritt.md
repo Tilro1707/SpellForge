@@ -12,9 +12,9 @@ Das Spiel heißt vorerst **SpellForge**.
 
 ## Jetzt
 **Aktueller Meilenstein:** M1 – Spieler + Gegner
-**Nächster kleiner Schritt:** `.vs/` in `.gitignore`, Tutorial-Stand committen (liegt in `spellforge`), dann Auflösung für Querformat-Pixel-Art einstellen. Nearest ist schon gesetzt.
-**Letzte Aktivität:** 2026-12-21 (Dodge the Creeps komplett)
-**Repo:** https://github.com/Tilro1707/SpellForge (Wurzel `D:\GameDev\Godot\SpellForge`, Godot-Projekt im Unterordner `spellforge`)
+**Nächster kleiner Schritt:** Im neuen Projekt `spell-forge` den Pixel-Look einstellen (Basisauflösung Querformat, Stretch Mode, Texture Filter = Nearest), dann Player-Szene mit `CharacterBody2D`.
+**Letzte Aktivität:** 2026-12-22 (neues Projekt `spell-forge`, Merge und Push)
+**Repo:** https://github.com/Tilro1707/SpellForge (Wurzel `D:\GameDev\Godot\SpellForge`, Godot-Projekt im Unterordner `spell-forge`; Tutorial liegt in `D:\GameDev\Godot\DodgeTheCreeps`)
 
 ## Erledigt
 - [x] Godot-Projekt `spellforge` angelegt, Git-Repo, erster Commit, Merge mit Initial commit, Push (2026-12-19)
@@ -55,3 +55,7 @@ Pro Session 2–3 Zeilen: Was gemacht? Was hängt? Was ist der nächste Schritt?
 - Offen für M0: Begriffsliste (5 Unity↔Godot-Begriffe) und Scene/Node/Signal in eigenen Worten.
 - M0-Abschlussfragen beantwortet (Node ≈ GameObject, Scene ≈ Prefab, Signal Hit, `Instantiate<Mob>()` + `AddChild`, `[Export]`, `_Process`, Groups, Canvas/Control). Schwach: der Typ in `Instantiate<Mob>()` ist ein Typ-Parameter, kein Name.
 - M0 abgeschlossen. Nächster Schritt: M1, Pixel-Einstellungen und Player in `spellforge`.
+
+### 2026-12-22
+- Tutorial nach `DodgeTheCreeps` verschoben, leeres Projekt `spell-forge` angelegt. Merge-Konflikte in den Doku-Dateien mit `git checkout --ours` gelöst, gepusht.
+- Nächster Schritt: Pixel-Look, dann Player.

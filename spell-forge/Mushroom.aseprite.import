@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://ckln7pgmavk5s"
+path="res://.godot/imported/Mushroom.aseprite-4c9c929836eb4400c5d250d9ab71b964.res"
+
+[deps]
+
+source_file="res://Mushroom.aseprite"
+dest_files=["res://.godot/imported/Mushroom.aseprite-4c9c929836eb4400c5d250d9ab71b964.res"]
+
+[params]
+
