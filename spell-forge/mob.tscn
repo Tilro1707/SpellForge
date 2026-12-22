@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://d3xs0xnmmjo6e"]
+
+[ext_resource type="Script" uid="uid://7ymxryixp067" path="res://Mob.cs" id="1_nokgg"]
+[ext_resource type="Texture2D" uid="uid://44l223mwvq5x" path="res://art/SnowMen.aseprite" id="2_ubaqv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v5ms8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ubaqv")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0lsrk"]
+radius = 6.0
+height = 16.0
+
+[node name="Mob" type="CharacterBody2D" unique_id=1917536493 groups=["Enemy"]]
+script = ExtResource("1_nokgg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1280469984]
+sprite_frames = SubResource("SpriteFrames_v5ms8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=823225423]
+shape = SubResource("CapsuleShape2D_0lsrk")

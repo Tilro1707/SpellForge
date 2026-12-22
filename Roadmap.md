@@ -38,8 +38,8 @@ Ziel: [[Ziel]] · Stand: [[Fortschritt]] · Regeln: [[CLAUDE]]
 **Fertig wenn:** Dodge the Creeps läuft, und du kannst erklären, was eine Scene, ein Node und ein Signal ist.
 
 ## M1 – Spieler + Gegner (3–5 Tage)
-- [ ] Pixel-Einstellungen: Texture Filter = Nearest, Stretch Mode passend zu Pixel Art
-- [ ] `Player` (CharacterBody2D), Bewegung mit WASD, `Camera2D` folgt
+- [x] Pixel-Einstellungen: Texture Filter = Nearest, Stretch Mode passend zu Pixel Art
+- [x] `Player` (CharacterBody2D), Bewegung mit WASD, `Camera2D` folgt
 - [ ] `Enemy` (Basic) läuft auf den Spieler zu, Spieler verliert Leben bei Kontakt
 - [ ] Gegner spawnen am Bildschirmrand
 **Fertig wenn:** Du läufst vor 30 Gegnern weg und stirbst.

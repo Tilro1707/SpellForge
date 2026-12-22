@@ -12,8 +12,8 @@ Das Spiel heißt vorerst **SpellForge**.
 
 ## Jetzt
 **Aktueller Meilenstein:** M1 – Spieler + Gegner
-**Nächster kleiner Schritt:** Im neuen Projekt `spell-forge` den Pixel-Look einstellen (Basisauflösung Querformat, Stretch Mode, Texture Filter = Nearest), dann Player-Szene mit `CharacterBody2D`.
-**Letzte Aktivität:** 2026-12-22 (neues Projekt `spell-forge`, Merge und Push)
+**Nächster kleiner Schritt:** Mob-Bewegung nach `_PhysicsProcess`, committen. Danach: Player verliert Leben bei Kontakt mit dem Gegner.
+**Letzte Aktivität:** 2026-12-22 (Player und Mob mit MoveAndSlide, Mob findet Player über Group)
 **Repo:** https://github.com/Tilro1707/SpellForge (Wurzel `D:\GameDev\Godot\SpellForge`, Godot-Projekt im Unterordner `spell-forge`; Tutorial liegt in `D:\GameDev\Godot\DodgeTheCreeps`)
 
 ## Erledigt
@@ -59,3 +59,9 @@ Pro Session 2–3 Zeilen: Was gemacht? Was hängt? Was ist der nächste Schritt?
 ### 2026-12-22
 - Tutorial nach `DodgeTheCreeps` verschoben, leeres Projekt `spell-forge` angelegt. Merge-Konflikte in den Doku-Dateien mit `git checkout --ours` gelöst, gepusht.
 - Nächster Schritt: Pixel-Look, dann Player.
+- Pixel-Look (320×180) und Aseprite Wizard laufen, Player bewegt sich. Mob-Script angefangen, findet den Player noch nicht (`GetNode` sucht unter dem Mob).
+- Hängt: Unsicherheit, welcher Node-Typ wofür passt. Morgen als Erstes mit mehr Hilfe durchgehen.
+
+### 2026-12-22 (Abend)
+- Player und Mob sind `CharacterBody2D` mit `MoveAndSlide()`, Mob findet den Player über eine Group (Cast).
+- Nächster Schritt: Kontaktschaden.
